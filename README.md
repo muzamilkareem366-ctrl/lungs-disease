@@ -1,1 +1,1 @@
-# lungs-disease
+# lungs-cancer-predictions
